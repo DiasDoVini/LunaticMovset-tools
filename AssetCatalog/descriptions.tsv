@@ -1,0 +1,202 @@
+# Folder/NewName.png<TAB>descricao (usada pelo "apply" para gerar CATALOG.md)
+BloodMage/Proj_GemHookRuby_234.png	Gancho de rubi: gema vermelha facetada, serve de ponta/orbe de sangue pequeno
+BloodMage/Proj_BloodCloudMoving_243.png	Nuvem de sangue andando (4 quadros)
+BloodMage/Proj_BloodCloudRaining_244.png	Nuvem de sangue chovendo, mais larga (6 quadros)
+BloodMage/Proj_BloodRain_245.png	Gota/risco de chuva de sangue, fino e vertical
+BloodMage/Proj_PoisonDartBlowgun_267.png	Dardo com ponta vermelha, projétil perfurante pequeno
+BloodMage/Proj_VampireKnife_304.png	Faca vampírica vermelha brilhante, projétil de roubo de vida
+BloodMage/Proj_SharpTears_756.png	Espinho/lágrima de sangue longo que brota do chão (6 quadros, 200 px)
+DarkMage/NPC_Reaper_253.png	Ceifador com foice, silhueta escura (3 quadros), bom para invocação sombria
+DarkMage/Proj_BallOHurt_25.png	Bola de espinhos roxa-azulada
+DarkMage/Proj_DeathSickle_274.png	Foice da morte roxa em arco, projétil giratório
+DarkMage/Proj_VenomArrow_282.png	Flecha roxa/rosa
+DarkMage/Proj_VenomBullet_283.png	Rastro fino de bala roxa
+DarkMage/Proj_UnholyArrow_4.png	Flecha profana azul-arroxeada
+DarkMage/Proj_DemonSickle_44.png	Meia-lua demoníaca roxa (foice), girar como lâmina
+DarkMage/Proj_DemonScythe_45.png	Igual à Demon Sickle (mesma arte)
+DarkMage/Proj_DarkLance_46.png	Lança sombria roxa, diagonal
+DarkMage/Proj_CultistBossFireBallClone_468.png	Bola de fogo sombria do clone do cultista (4 quadros)
+EarthMage/NPC_GolemFistLeft_247.png	Punho esquerdo do Golem (pedra marrom)
+EarthMage/NPC_GolemFistRight_248.png	Punho direito do Golem
+EarthMage/Proj_PalladiumPike_212.png	Lança de paládio laranja, diagonal
+EarthMage/Proj_ChlorophytePartisan_222.png	Lança de clorofita verde, diagonal
+EarthMage/Proj_ChlorophyteArrow_225.png	Flecha de clorofita verde
+EarthMage/Proj_CrystalLeaf_226.png	Folha de cristal verde
+EarthMage/Proj_CrystalLeafShot_227.png	Tiro da folha de cristal, pequeno e verde
+EarthMage/Proj_SporeCloud_228.png	Nuvem de esporos verde (5 quadros)
+EarthMage/Proj_ChlorophyteOrb_229.png	Orbe de clorofita verde brilhante (4 quadros)
+EarthMage/Proj_BoulderStaffOfEarth_261.png	Pedregulho redondo marrom-alaranjado
+EarthMage/Proj_GolemFist_262.png	Punho de pedra do Golem, projétil de soco
+FireMage/Proj_PalladiumPike_212.png	Lança de paládio laranja (duplicada da pasta EarthMage)
+FireMage/Proj_ExplosiveBullet_286.png	Rastro fino de bala incendiária
+FireMage/Proj_Flamelash_34.png	Chama/labareda pequena, bom núcleo de bola de fogo
+FireMage/Proj_Sunfury_35.png	Explosão/estrela de fogo com pontas
+FireMage/Proj_Meteor1_424.png	Meteoro rochoso em brasa (variação 1)
+FireMage/Proj_Meteor2_425.png	Meteoro rochoso em brasa (variação 2)
+FireMage/Proj_Meteor3_426.png	Meteoro rochoso em brasa (variação 3)
+FireMage/Proj_CultistBossFireBall_467.png	Bola de fogo do cultista, grande e brilhante com cauda (4 quadros)
+FireMage/Proj_ApprenticeStaffT3Shot_711.png	Rajada de fogo amarela alongada, tipo cometa
+FireMage/Proj_FireWhip_913.png	Segmentos do chicote de fogo (folha de partes, não animação)
+IceMage/Proj_FrostBeam_257.png	Raio de gelo, linha fina ciano
+IceMage/Proj_IceSickle_263.png	Foice de gelo azul em arco
+IceMage/Proj_NorthPoleWeapon_342.png	Lança Polo Norte, diagonal
+IceMage/Proj_NorthPoleSpear_343.png	Estaca de gelo vertical
+IceMage/Proj_NorthPoleSnowflake_344.png	Floco de neve pequeno (3 variações)
+IceMage/Proj_FrostWave_348.png	Onda de gelo em meia-lua dupla
+IceMage/Proj_FrostShard_349.png	Estilhaço de gelo (5 variações)
+IceMage/Proj_MartianTurretBolt_435.png	Raio ondulado azul (4 quadros)
+IceMage/Proj_InfluxWaver_451.png	Espada de cristal de gelo
+IceMage/Proj_ChargedBlasterOrb_459.png	Orbe de energia azul em meia-lua (3 quadros)
+IceMage/Proj_CultistBossIceMist_464.png	Estrela de gelo grande do cultista (névoa de gelo)
+IceMage/Proj_CoolWhipProj_917.png	Floco de neve grande e detalhado
+IceMage/Proj_DeerclopsIceSpike_961.png	Estacas de gelo horizontais do Deerclops (5 quadros)
+LightMage/Proj_EyeBeam_259.png	Feixe dourado vertical curto
+LightMage/Proj_IchorBullet_279.png	Rastro de bala dourada
+LightMage/Proj_GoldenShowerFriendly_280.png	Gota/faísca dourada pequena
+LightMage/Proj_MedusaHeadRay_536.png	Raio da Medusa, quase invisível (brilho sutil)
+LightMage/Proj_FireWhipProj_918.png	Traço branco longo com brilho, tingível (lança de luz)
+LightMage/Proj_FairyQueenLance_919.png	Lança da Imperatriz da Luz, branca e tingível
+LightMage/Proj_FairyQueenSunDance_923.png	Raio longo da Dança do Sol da Imperatriz, branco e tingível (802 px)
+LightMage/Proj_MagicDagger_93.png	Adaga mágica dourada
+LightMage/Proj_FairyQueenMagicItemShot_931.png	Brilho/estrela branca com halo, tingível
+LightMage/Proj_FairyQueenRangedItemShot_932.png	Flecha de luz branca longa, tingível
+LightMage/Proj_FinalFractal_933.png	Lâmina branca vertical (5 variações), tingível
+LightningMage/NPC_AngryNimbus_250.png	Nuvem de tempestade raivosa (4 quadros), boa para invocação
+LightningMage/Proj_GoldenBullet_287.png	Rastro de bala dourada
+LightningMage/Proj_SniperBullet_302.png	Rastro longo e fino amarelo
+LightningMage/Proj_Electrosphere_443.png	Anel elétrico azul crepitante (4 quadros)
+LightningMage/Proj_CultistBossLightningOrb_465.png	Orbe de raio do cultista, grande (4 quadros)
+LightningMage/Proj_Trident_47.png	Tridente dourado, diagonal
+LunaticCultist/Item_FallenStar_75.png	Estrela cadente (8 quadros)
+LunaticCultist/Misc_Moon_0.png	Lua comum, 8 fases de 50x50
+LunaticCultist/Misc_Moon_1.png	Lua laranja, 8 fases
+LunaticCultist/Misc_Moon_2.png	Lua verde com anel, 8 fases
+LunaticCultist/Misc_Moon_3.png	Lua azul-esverdeada, 8 fases
+LunaticCultist/Misc_Moon_4.png	Lua gelada ciano, 8 fases
+LunaticCultist/Misc_Moon_5.png	Lua verde, 8 fases
+LunaticCultist/Misc_Moon_6.png	Lua rosa, 8 fases
+LunaticCultist/Misc_Moon_7.png	Lua laranja manchada, 8 fases
+LunaticCultist/Misc_Moon_8.png	Lua rosa com luas menores, 8 fases
+LunaticCultist/Misc_Moon_Pumpkin.png	Lua de abóbora, 8 fases
+LunaticCultist/NPC_CultistTablet_437.png	Tábua misteriosa do cultista (4 quadros)
+LunaticCultist/NPC_CultistDevote_438.png	Cultista devoto azul (4 quadros)
+NebulaSky/Misc_SkyGradient.png	Gradiente vertical do céu da Nebulosa (esticar na tela)
+NebulaSky/Misc_SkyBeam.png	Feixe de luz descendo do céu, rosa
+NebulaSky/Misc_Planet.png	Planeta da Nebulosa (arte grande 1920x1040)
+NebulaSky/NPC_NebulaBrain_420.png	Inimigo cérebro da Nebulosa (6 quadros)
+NebulaSky/NPC_NebulaHeadcrab_421.png	Sugador da Nebulosa (6 quadros)
+NebulaSky/NPC_NebulaBeast_423.png	Besta da Nebulosa (12 quadros)
+NebulaSky/NPC_NebulaSoldier_424.png	Soldado/predador da Nebulosa (12 quadros)
+NebulaSky/Proj_GemHookAmethyst_230.png	Gancho de ametista: gema roxa
+NebulaSky/Proj_Kraken_554.png	Ioiô Kraken: anel ciano pequeno
+NebulaSky/Proj_NebulaArcanum_617.png	Estrela rosa em espiral (Nebula Arcanum)
+NebulaSky/Proj_NebulaBlaze1_634.png	Chama rosa da Nebula Blaze (4 quadros)
+NebulaSky/Proj_NebulaBlaze2_635.png	Chama rosa maior da Nebula Blaze (4 quadros)
+NebulaSky/Proj_LunarHookNebula_648.png	Gancho lunar da Nebulosa
+NebulaSky/Proj_SpiritFlame_659.png	Chama espiritual roxa (6 quadros)
+NebulaSky/Proj_DD2DrakinShot_671.png	Tiro roxo em gota com cauda (2 quadros)
+NebulaSky/Proj_DD2DarkMageBolt_675.png	Orbe rosa brilhante
+NebulaSky/Proj_QueenSlimeGelAttack_926.png	Bolha de gel roxa e azul
+NebulaSky/Proj_QueenSlimeHook_935.png	Gancho de gel roxo
+NebulaSky/Misc_FloatingRock_0.png	Rocha flutuante do céu (variação 0)
+NebulaSky/Misc_FloatingRock_1.png	Rocha flutuante do céu (variação 1)
+NebulaSky/Misc_FloatingRock_2.png	Rocha flutuante do céu (variação 2)
+Ritual/Misc_RitualCenter.png	Selo central do ritual (losango com runas)
+Ritual/Misc_RitualInner.png	Círculo interno do ritual (quadrado e arcos)
+Ritual/Misc_RitualOuter.png	Anel externo do ritual com runas
+SolarSky/Misc_SkyGradient.png	Gradiente vertical do céu Solar
+SolarSky/Misc_MeteorStreak.png	Meteoro flamejante em diagonal (4 quadros)
+SolarSky/NPC_SolarCrawltipedeHead_412.png	Cabeça da centopeia solar
+SolarSky/NPC_SolarCrawltipedeBody_413.png	Corpo da centopeia solar
+SolarSky/NPC_SolarCrawltipedeTail_414.png	Cauda da centopeia solar
+SolarSky/NPC_SolarDrakomire_415.png	Drakomire solar (10 quadros)
+SolarSky/NPC_SolarDrakomireRider_416.png	Cavaleiro do Drakomire (10 quadros)
+SolarSky/NPC_SolarSroller_417.png	Selenian rolante solar (15 quadros)
+SolarSky/NPC_SolarCorite_418.png	Corite: bola de rocha em chamas (8 quadros)
+SolarSky/NPC_SolarSolenian_419.png	Selenian solar com lâminas (17 quadros)
+SolarSky/Misc_Planet.png	Planeta Solar vermelho (1070x1070)
+SolarSky/Proj_GemHookTopaz_231.png	Gancho de topázio: gema amarela
+SolarSky/Proj_HelFire_553.png	Ioiô Hel-Fire: orbe de fogo pequeno
+SolarSky/Proj_VortexVortexLightning_578.png	Portal/estrela verde escura (duplicado do Vortex)
+SolarSky/Proj_VortexVortexPortal_579.png	Portal verde do Vortex (duplicado)
+SolarSky/Proj_SolarWhipSword_611.png	Lâmina da Solar Eruption em segmentos
+SolarSky/Proj_SolarWhipSwordExplosion_612.png	Explosão solar grande (5 quadros)
+SolarSky/Proj_Daybreak_636.png	Lança Daybreak flamejante
+SolarSky/Proj_LunarHookSolar_646.png	Gancho lunar Solar
+SolarSky/Proj_MonkStaffT2_699.png	Lança do monge, diagonal
+SolarSky/Proj_MonkStaffT2Ghast_700.png	Dragão/espírito de fogo em forma de cabeça (4 quadros)
+SolarSky/Proj_HoneyRocket_790.png	Foguete laranja
+SolarSky/Proj_MiniNukeMineII_798.png	Mina com núcleo vermelho
+SolarSky/Proj_BloodNautilusTears_813.png	Lágrima vermelha brilhante pequena
+SolarSky/Proj_DaybreakExplosion_953.png	Explosão do Daybreak (5 quadros)
+StarDustSky/Misc_SkyGradient.png	Gradiente vertical do céu Stardust
+StarDustSky/NPC_StardustWormHead_402.png	Cabeça do verme Stardust
+StarDustSky/NPC_StardustWormBody_403.png	Corpo do verme Stardust
+StarDustSky/NPC_StardustWormTail_404.png	Cauda do verme Stardust
+StarDustSky/NPC_StardustCellBig_405.png	Célula Stardust grande (4 quadros)
+StarDustSky/NPC_StardustCellSmall_406.png	Célula Stardust pequena (2 quadros)
+StarDustSky/NPC_StardustJellyfishBig_407.png	Água-viva Stardust (5 quadros)
+StarDustSky/Misc_Planet.png	Planeta Stardust azul (722x722)
+StarDustSky/Proj_GemHookSapphire_232.png	Gancho de safira: gema azul
+StarDustSky/Proj_ChargedBlasterLaser_461.png	Ponta de laser azul-clara (3 quadros)
+StarDustSky/Proj_CultistBossLightningOrb_465.png	Orbe de raio do cultista (duplicado)
+StarDustSky/Proj_Kraken_554.png	Ioiô Kraken: anel ciano (duplicado)
+StarDustSky/Proj_SpikedSlimeSpike_605.png	Espinho azul pequeno
+StarDustSky/Proj_StardustCellMinionShot_614.png	Tiro da célula Stardust (4 quadros)
+StarDustSky/Proj_StardustDragon1_625.png	Cabeça do dragão Stardust
+StarDustSky/Proj_StardustDragon2_626.png	Corpo 1 do dragão Stardust
+StarDustSky/Proj_StardustDragon3_627.png	Corpo 2 do dragão Stardust
+StarDustSky/Proj_StardustDragon4_628.png	Cauda do dragão Stardust
+StarDustSky/Proj_LunarHookStardust_649.png	Gancho lunar Stardust
+StarDustSky/Proj_ThunderStaffShot_731.png	Faísca azul em estrela (4 quadros)
+StarDustSky/Proj_ThunderSpearShot_732.png	Raio ondulado azul (4 quadros)
+StarDustSky/Misc_TwinkleStar_0.png	Estrela cintilante azul grande (já usada no código)
+StarDustSky/Misc_TwinkleStar_1.png	Estrela cintilante azul pequena (já usada no código)
+VoidMage/Proj_InsanityShadowFriendly_964.png	Mão/garra sombria branca, tingível
+VoidMage/Misc_SunEclipse.png	Anel do eclipse solar
+VortexSky/Misc_SkyGradient.png	Gradiente vertical do céu do Vortex
+VortexSky/Misc_LightningBolt.png	Raio que cai do céu (já usado no código)
+VortexSky/Misc_LightningFlash.png	Clarão do raio (já usado no código)
+VortexSky/NPC_VortexRifleman_425.png	Atirador do Vortex (13 quadros)
+VortexSky/NPC_VortexHornetQueen_426.png	Rainha vespa do Vortex (15 quadros)
+VortexSky/NPC_VortexHornet_427.png	Vespa do Vortex (9 quadros)
+VortexSky/NPC_VortexSoldier_429.png	Soldado do Vortex (10 quadros)
+VortexSky/Misc_Planet.png	Planeta Vortex verde (634x634)
+VortexSky/Proj_GemHookEmerald_233.png	Gancho de esmeralda: gema verde
+VortexSky/Proj_MagnetSphereBall_254.png	Esfera magnética ciano (5 quadros)
+VortexSky/Proj_BrainScramblerBolt_436.png	Raio verde curto (4 quadros)
+VortexSky/Proj_PhantasmalSphere_454.png	Esfera fantasmagórica branca e ciano (2 quadros)
+VortexSky/Proj_PhantasmalBolt_462.png	Raio fantasmagórico ciano (5 quadros)
+VortexSky/Proj_Kraken_554.png	Ioiô Kraken: anel ciano (duplicado)
+VortexSky/Proj_VortexVortexLightning_578.png	Portal/estrela verde escura do Vortex
+VortexSky/Proj_VortexVortexPortal_579.png	Portal verde do Vortex
+VortexSky/Proj_SpikedSlimeSpike_605.png	Espinho azul pequeno (duplicado)
+VortexSky/Proj_VortexBeaterRocket_616.png	Foguete do Vortex Beater
+VortexSky/Proj_NebulaArcanumSubshot_618.png	Subtiro do Nebula Arcanum (verde aqui)
+VortexSky/Proj_PhantasmArrow_631.png	Flecha fantasma verde
+VortexSky/Proj_MoonlordBullet_638.png	Rastro de bala lunar verde
+VortexSky/Proj_MoonlordArrow_639.png	Flecha lunar verde
+VortexSky/Proj_MoonlordArrowTrail_640.png	Rastro da flecha lunar
+VortexSky/Proj_MoonlordTurret_641.png	Torreta lunar: portal verde escuro
+VortexSky/Proj_MoonlordTurretLaser_642.png	Laser da torreta lunar (7 quadros)
+VortexSky/Proj_LunarFlare_645.png	Chama lunar verde (7 quadros)
+VortexSky/Proj_LunarHookVortex_647.png	Gancho lunar Vortex
+VortexSky/Proj_SuspiciousTentacle_650.png	Tentáculo suspeito: olho verde com tentáculos (4 quadros)
+WaterMage/Proj_BlueMoon_26.png	Bola de espinhos azul (Blue Moon)
+WaterMage/Proj_NanoBullet_285.png	Rastro de bala azul
+WaterMage/Proj_Anchor_383.png	Âncora de ferro
+WaterMage/Proj_Sharknado_384.png	Sharknado: tornado d'água azul (6 quadros)
+WaterMage/Proj_SharknadoBolt_385.png	Anel/tiro d'água azul do Sharknado (3 quadros)
+WaterMage/Proj_Cthulunado_386.png	Cthulunado: tornado d'água azul (6 quadros)
+WaterMage/Proj_Tempest_407.png	Tornado ciano em funil (6 quadros)
+WaterMage/Proj_Typhoon_409.png	Anel d'água ciano do Typhoon (3 quadros)
+WaterMage/Proj_Bubble_410.png	Bolha iridescente
+WindMage/Proj_ToxicCloud_511.png	Nuvem verde-água (variação 1)
+WindMage/Proj_ToxicCloud2_512.png	Nuvem verde-água (variação 2)
+WindMage/Proj_ToxicCloud3_513.png	Nuvem verde-água (variação 3)
+WindMage/Proj_TheDaoofPow_63.png	Mangual yin-yang cinza
+WindMage/Proj_DD2SquireSonicBoom_684.png	Onda sônica em meia-lua branca, tingível
+WindMage/Proj_ThunderSpear_730.png	Lança do trovão, diagonal
+WindMage/Proj_WeatherPainShot_969.png	Mini tornado cinza (8 quadros)
+WindMage/Proj_NightsEdge_972.png	Corte em arco branco (4 quadros), tingível: rajada de vento cortante
+WindMage/Proj_TrueNightsEdge_973.png	Corte em arco branco (4 quadros), tingível

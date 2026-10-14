@@ -1,0 +1,202 @@
+Folder	OldName	NewName	Kind	Id	Vanilla	Width	Height	Frames	Color	ColorName
+BloodMage	Projectile_234.png	Proj_GemHookRuby_234.png	Projectile	234	GemHookRuby	18	18	1	A53633	red
+BloodMage	Projectile_243.png	Proj_BloodCloudMoving_243.png	Projectile	243	BloodCloudMoving	28	112	4	A35653	red
+BloodMage	Projectile_244.png	Proj_BloodCloudRaining_244.png	Projectile	244	BloodCloudRaining	54	156	6	B35956	red
+BloodMage	Projectile_245.png	Proj_BloodRain_245.png	Projectile	245	BloodRain	2	30	1	EC5F62	red
+BloodMage	Projectile_267.png	Proj_PoisonDartBlowgun_267.png	Projectile	267	PoisonDartBlowgun	14	28	1	973333	red
+BloodMage	Projectile_304.png	Proj_VampireKnife_304.png	Projectile	304	VampireKnife	14	30	1	BA2626	red
+BloodMage	Projectile_756.png	Proj_SharpTears_756.png	Projectile	756	SharpTears	200	192	6	BE3844	red
+DarkMage	NPC_253.png	NPC_Reaper_253.png	NPC	253	Reaper	34	234	3	251B24	black
+DarkMage	Projectile_25.png	Proj_BallOHurt_25.png	Projectile	25	BallOHurt	34	34	1	5B4E9D	blue
+DarkMage	Projectile_274.png	Proj_DeathSickle_274.png	Projectile	274	DeathSickle	52	42	1	A134FF	purple
+DarkMage	Projectile_282.png	Proj_VenomArrow_282.png	Projectile	282	VenomArrow	14	38	1	7D5C9B	purple
+DarkMage	Projectile_283.png	Proj_VenomBullet_283.png	Projectile	283	VenomBullet	2	40	1	9F5FAA	pink
+DarkMage	Projectile_4.png	Proj_UnholyArrow_4.png	Projectile	4	UnholyArrow	14	32	1	605797	blue
+DarkMage	Projectile_44.png	Proj_DemonSickle_44.png	Projectile	44	DemonSickle	48	48	1	6831CB	purple
+DarkMage	Projectile_45.png	Proj_DemonScythe_45.png	Projectile	45	DemonScythe	48	48	1	6831CB	purple
+DarkMage	Projectile_46.png	Proj_DarkLance_46.png	Projectile	46	DarkLance	100	100	1	6F3C90	purple
+DarkMage	Projectile_468.png	Proj_CultistBossFireBallClone_468.png	Projectile	468	CultistBossFireBallClone	40	168	4	5F2DD6	purple
+EarthMage	NPC_247.png	NPC_GolemFistLeft_247.png	NPC	247	GolemFistLeft	50	40	1	712F09	orange
+EarthMage	NPC_248.png	NPC_GolemFistRight_248.png	NPC	248	GolemFistRight	50	40	1	712F09	orange
+EarthMage	Projectile_212.png	Proj_PalladiumPike_212.png	Projectile	212	PalladiumPike	100	100	1	BA6037	orange
+EarthMage	Projectile_222.png	Proj_ChlorophytePartisan_222.png	Projectile	222	ChlorophytePartisan	116	116	1	646429	yellow
+EarthMage	Projectile_225.png	Proj_ChlorophyteArrow_225.png	Projectile	225	ChlorophyteArrow	18	34	1	4F8A1E	green
+EarthMage	Projectile_226.png	Proj_CrystalLeaf_226.png	Projectile	226	CrystalLeaf	22	42	1	4A8650	green
+EarthMage	Projectile_227.png	Proj_CrystalLeafShot_227.png	Projectile	227	CrystalLeafShot	26	16	1	60A651	green
+EarthMage	Projectile_228.png	Proj_SporeCloud_228.png	Projectile	228	SporeCloud	30	150	5	66D822	green
+EarthMage	Projectile_229.png	Proj_ChlorophyteOrb_229.png	Projectile	229	ChlorophyteOrb	30	120	4	69DF34	green
+EarthMage	Projectile_261.png	Proj_BoulderStaffOfEarth_261.png	Projectile	261	BoulderStaffOfEarth	32	32	1	AE5317	orange
+EarthMage	Projectile_262.png	Proj_GolemFist_262.png	Projectile	262	GolemFist	30	38	1	763108	orange
+FireMage	Projectile_212.png	Proj_PalladiumPike_212.png	Projectile	212	PalladiumPike	100	100	1	BA6037	orange
+FireMage	Projectile_286.png	Proj_ExplosiveBullet_286.png	Projectile	286	ExplosiveBullet	2	40	1	F04712	red
+FireMage	Projectile_34.png	Proj_Flamelash_34.png	Projectile	34	Flamelash	48	384	6	F3A926	orange
+FireMage	Projectile_35.png	Proj_Sunfury_35.png	Projectile	35	Sunfury	38	38	1	F45117	orange
+FireMage	Projectile_424.png	Proj_Meteor1_424.png	Projectile	424	Meteor1	36	36	1	B97137	orange
+FireMage	Projectile_425.png	Proj_Meteor2_425.png	Projectile	425	Meteor2	32	34	1	B97138	orange
+FireMage	Projectile_426.png	Proj_Meteor3_426.png	Projectile	426	Meteor3	36	36	1	B7773F	orange
+FireMage	Projectile_467.png	Proj_CultistBossFireBall_467.png	Projectile	467	CultistBossFireBall	54	208	4	FDCE57	yellow
+FireMage	Projectile_711.png	Proj_ApprenticeStaffT3Shot_711.png	Projectile	711	ApprenticeStaffT3Shot	34	90	1	EED14C	yellow
+FireMage	Projectile_913.png	Proj_FireWhip_913.png	Projectile	913	FireWhip	22	140	1	D76D2F	orange
+IceMage	Projectile_257.png	Proj_FrostBeam_257.png	Projectile	257	FrostBeam	2	120	1	54DEFF	cyan
+IceMage	Projectile_263.png	Proj_IceSickle_263.png	Projectile	263	IceSickle	34	34	1	2AA6DB	blue
+IceMage	Projectile_342.png	Proj_NorthPoleWeapon_342.png	Projectile	342	NorthPoleWeapon	116	116	1	4B8188	cyan
+IceMage	Projectile_343.png	Proj_NorthPoleSpear_343.png	Projectile	343	NorthPoleSpear	18	70	1	3796BC	blue
+IceMage	Projectile_344.png	Proj_NorthPoleSnowflake_344.png	Projectile	344	NorthPoleSnowflake	26	78	3	8EC9DF	blue
+IceMage	Projectile_348.png	Proj_FrostWave_348.png	Projectile	348	FrostWave	80	48	1	9DD0DF	cyan
+IceMage	Projectile_349.png	Proj_FrostShard_349.png	Projectile	349	FrostShard	12	150	5	8FB0BF	blue
+IceMage	Projectile_435.png	Proj_MartianTurretBolt_435.png	Projectile	435	MartianTurretBolt	34	64	4	57B9DE	blue
+IceMage	Projectile_451.png	Proj_InfluxWaver_451.png	Projectile	451	InfluxWaver	48	48	1	59BAE0	blue
+IceMage	Projectile_459.png	Proj_ChargedBlasterOrb_459.png	Projectile	459	ChargedBlasterOrb	36	102	3	70D6EB	cyan
+IceMage	Projectile_464.png	Proj_CultistBossIceMist_464.png	Projectile	464	CultistBossIceMist	92	102	1	63B0E0	blue
+IceMage	Projectile_917.png	Proj_CoolWhipProj_917.png	Projectile	917	CoolWhipProj	46	46	1	479EEF	blue
+IceMage	Projectile_961.png	Proj_DeerclopsIceSpike_961.png	Projectile	961	DeerclopsIceSpike	200	240	5	88BBE2	blue
+LightMage	Projectile_259.png	Proj_EyeBeam_259.png	Projectile	259	EyeBeam	8	48	1	FFC91F	yellow
+LightMage	Projectile_279.png	Proj_IchorBullet_279.png	Projectile	279	IchorBullet	2	20	1	FEE413	yellow
+LightMage	Projectile_280.png	Proj_GoldenShowerFriendly_280.png	Projectile	280	GoldenShowerFriendly	10	16	1	F5CC1F	yellow
+LightMage	Projectile_536.png	Proj_MedusaHeadRay_536.png	Projectile	536	MedusaHeadRay	20	100	5	B6AF6F	yellow
+LightMage	Projectile_918.png	Proj_FireWhipProj_918.png	Projectile	918	FireWhipProj	120	24	1	FEFEFE	white
+LightMage	Projectile_919.png	Proj_FairyQueenLance_919.png	Projectile	919	FairyQueenLance	120	24	1	EAEAEA	white
+LightMage	Projectile_923.png	Proj_FairyQueenSunDance_923.png	Projectile	923	FairyQueenSunDance	802	208	1	E0E0E0	white
+LightMage	Projectile_93.png	Proj_MagicDagger_93.png	Projectile	93	MagicDagger	10	24	1	AA8D18	yellow
+LightMage	Projectile_931.png	Proj_FairyQueenMagicItemShot_931.png	Projectile	931	FairyQueenMagicItemShot	36	36	1	B4B4B4	white
+LightMage	Projectile_932.png	Proj_FairyQueenRangedItemShot_932.png	Projectile	932	FairyQueenRangedItemShot	102	18	1	D3D3D3	white
+LightMage	Projectile_933.png	Proj_FinalFractal_933.png	Projectile	933	FinalFractal	24	120	5	EAEAEA	white
+LightningMage	NPC_250.png	NPC_AngryNimbus_250.png	NPC	250	AngryNimbus	48	168	4	688196	blue
+LightningMage	Projectile_287.png	Proj_GoldenBullet_287.png	Projectile	287	GoldenBullet	2	40	1	C3AD35	yellow
+LightningMage	Projectile_302.png	Proj_SniperBullet_302.png	Projectile	302	SniperBullet	2	136	1	FEE113	yellow
+LightningMage	Projectile_443.png	Proj_Electrosphere_443.png	Projectile	443	Electrosphere	102	408	4	57BADF	blue
+LightningMage	Projectile_465.png	Proj_CultistBossLightningOrb_465.png	Projectile	465	CultistBossLightningOrb	100	400	4	5FA0C7	blue
+LightningMage	Projectile_47.png	Proj_Trident_47.png	Projectile	47	Trident	70	70	1	947C34	yellow
+LunaticCultist	Item_75.png	Item_FallenStar_75.png	Item	75	FallenStar	22	208	8	C9BC42	yellow
+LunaticCultist	Moon_0.png	Misc_Moon_0.png	Misc	-1		50	400	8	969084	gray
+LunaticCultist	Moon_1.png	Misc_Moon_1.png	Misc	-1		50	400	8	C29C60	orange
+LunaticCultist	Moon_2.png	Misc_Moon_2.png	Misc	-1		50	400	8	95B788	green
+LunaticCultist	Moon_3.png	Misc_Moon_3.png	Misc	-1		50	400	8	69AAA0	cyan
+LunaticCultist	Moon_4.png	Misc_Moon_4.png	Misc	-1		50	400	8	AEE4ED	cyan
+LunaticCultist	Moon_5.png	Misc_Moon_5.png	Misc	-1		50	400	8	91AD3D	green
+LunaticCultist	Moon_6.png	Misc_Moon_6.png	Misc	-1		50	400	8	EDADCD	pink
+LunaticCultist	Moon_7.png	Misc_Moon_7.png	Misc	-1		50	400	8	CF8743	orange
+LunaticCultist	Moon_8.png	Misc_Moon_8.png	Misc	-1		50	400	8	B083A4	pink
+LunaticCultist	Moon_Pumpkin.png	Misc_Moon_Pumpkin.png	Misc	-1		50	400	8	D18A33	orange
+LunaticCultist	NPC_437.png	NPC_CultistTablet_437.png	NPC	437	CultistTablet	66	384	4	C5AB4C	yellow
+LunaticCultist	NPC_438.png	NPC_CultistDevote_438.png	NPC	438	CultistDevote	40	216	4	4A5A85	blue
+NebulaSky	Background.png	Misc_SkyGradient.png	Misc	-1		32	2048	1	D60073	pink
+NebulaSky	Beam.png	Misc_SkyBeam.png	Misc	-1		70	1017	1	D0B2CE	pink
+NebulaSky	NPC_420.png	NPC_NebulaBrain_420.png	NPC	420	NebulaBrain	44	312	6	C647B1	pink
+NebulaSky	NPC_421.png	NPC_NebulaHeadcrab_421.png	NPC	421	NebulaHeadcrab	50	252	6	A44EC3	purple
+NebulaSky	NPC_423.png	NPC_NebulaBeast_423.png	NPC	423	NebulaBeast	68	648	12	A43EBB	purple
+NebulaSky	NPC_424.png	NPC_NebulaSoldier_424.png	NPC	424	NebulaSoldier	50	792	12	A444B4	pink
+NebulaSky	Planet.png	Misc_Planet.png	Misc	-1		1920	1040	1	A34194	pink
+NebulaSky	Projectile_230.png	Proj_GemHookAmethyst_230.png	Projectile	230	GemHookAmethyst	18	20	1	A02BD4	purple
+NebulaSky	Projectile_554.png	Proj_Kraken_554.png	Projectile	554	Kraken	16	16	1	238D95	cyan
+NebulaSky	Projectile_617.png	Proj_NebulaArcanum_617.png	Projectile	617	NebulaArcanum	60	60	1	A763A8	pink
+NebulaSky	Projectile_634.png	Proj_NebulaBlaze1_634.png	Projectile	634	NebulaBlaze1	36	144	4	E881D7	pink
+NebulaSky	Projectile_635.png	Proj_NebulaBlaze2_635.png	Projectile	635	NebulaBlaze2	46	184	4	D389E9	purple
+NebulaSky	Projectile_648.png	Proj_LunarHookNebula_648.png	Projectile	648	LunarHookNebula	20	22	1	D741AC	pink
+NebulaSky	Projectile_659.png	Proj_SpiritFlame_659.png	Projectile	659	SpiritFlame	20	120	6	C550EF	purple
+NebulaSky	Projectile_671.png	Proj_DD2DrakinShot_671.png	Projectile	671	DD2DrakinShot	14	28	1	AE57D8	purple
+NebulaSky	Projectile_675.png	Proj_DD2DarkMageBolt_675.png	Projectile	675	DD2DarkMageBolt	18	18	1	FF9BF6	pink
+NebulaSky	Projectile_926.png	Proj_QueenSlimeGelAttack_926.png	Projectile	926	QueenSlimeGelAttack	34	34	1	833DAE	purple
+NebulaSky	Projectile_935.png	Proj_QueenSlimeHook_935.png	Projectile	935	QueenSlimeHook	14	32	1	814CB1	purple
+NebulaSky	Rock_0.png	Misc_FloatingRock_0.png	Misc	-1		16	22	1	7F8FA5	gray
+NebulaSky	Rock_1.png	Misc_FloatingRock_1.png	Misc	-1		16	16	1	7C8CA2	gray
+NebulaSky	Rock_2.png	Misc_FloatingRock_2.png	Misc	-1		18	18	1	7E8DA3	gray
+Ritual	Center.png	Misc_RitualCenter.png	Misc	-1		82	82	1	E3A2F9	purple
+Ritual	Inner.png	Misc_RitualInner.png	Misc	-1		360	360	1	EF65E3	pink
+Ritual	Outer.png	Misc_RitualOuter.png	Misc	-1		408	408	1	F75DEA	pink
+SolarSky	Background.png	Misc_SkyGradient.png	Misc	-1		8	2048	1	F40000	red
+SolarSky	Meteor.png	Misc_MeteorStreak.png	Misc	-1		82	328	4	FAB774	orange
+SolarSky	NPC_412.png	NPC_SolarCrawltipedeHead_412.png	NPC	412	SolarCrawltipedeHead	44	60	1	D46C2A	orange
+SolarSky	NPC_413.png	NPC_SolarCrawltipedeBody_413.png	NPC	413	SolarCrawltipedeBody	44	60	1	A96A46	orange
+SolarSky	NPC_414.png	NPC_SolarCrawltipedeTail_414.png	NPC	414	SolarCrawltipedeTail	44	60	1	DF6626	orange
+SolarSky	NPC_415.png	NPC_SolarDrakomire_415.png	NPC	415	SolarDrakomire	102	560	10	B66C2F	orange
+SolarSky	NPC_416.png	NPC_SolarDrakomireRider_416.png	NPC	416	SolarDrakomireRider	138	800	10	D07726	orange
+SolarSky	NPC_417.png	NPC_SolarSroller_417.png	NPC	417	SolarSroller	56	1080	15	C97130	orange
+SolarSky	NPC_418.png	NPC_SolarCorite_418.png	NPC	418	SolarCorite	52	416	8	D17127	orange
+SolarSky	NPC_419.png	NPC_SolarSolenian_419.png	NPC	419	SolarSolenian	76	1224	17	E68523	orange
+SolarSky	Planet.png	Misc_Planet.png	Misc	-1		1070	1070	1	B93D24	red
+SolarSky	Projectile_231.png	Proj_GemHookTopaz_231.png	Projectile	231	GemHookTopaz	18	18	1	C78E20	orange
+SolarSky	Projectile_553.png	Proj_HelFire_553.png	Projectile	553	HelFire	16	16	1	F4710A	orange
+SolarSky	Projectile_578.png	Proj_VortexVortexLightning_578.png	Projectile	578	VortexVortexLightning	60	60	1	63A995	cyan
+SolarSky	Projectile_579.png	Proj_VortexVortexPortal_579.png	Projectile	579	VortexVortexPortal	60	60	1	63A995	cyan
+SolarSky	Projectile_611.png	Proj_SolarWhipSword_611.png	Projectile	611	SolarWhipSword	30	138	1	ED8211	orange
+SolarSky	Projectile_612.png	Proj_SolarWhipSwordExplosion_612.png	Projectile	612	SolarWhipSwordExplosion	52	260	5	FDAC2E	orange
+SolarSky	Projectile_636.png	Proj_Daybreak_636.png	Projectile	636	Daybreak	30	100	1	F2871E	orange
+SolarSky	Projectile_646.png	Proj_LunarHookSolar_646.png	Projectile	646	LunarHookSolar	28	28	1	EA6E1B	orange
+SolarSky	Projectile_699.png	Proj_MonkStaffT2_699.png	Projectile	699	MonkStaffT2	116	120	1	C78C27	orange
+SolarSky	Projectile_700.png	Proj_MonkStaffT2Ghast_700.png	Projectile	700	MonkStaffT2Ghast	82	200	4	F59416	orange
+SolarSky	Projectile_790.png	Proj_HoneyRocket_790.png	Projectile	790	HoneyRocket	16	30	1	CE7916	orange
+SolarSky	Projectile_798.png	Proj_MiniNukeMineII_798.png	Projectile	798	MiniNukeMineII	24	24	1	B45C2F	orange
+SolarSky	Projectile_813.png	Proj_BloodNautilusTears_813.png	Projectile	813	BloodNautilusTears	72	72	1	C30000	red
+SolarSky	Projectile_953.png	Proj_DaybreakExplosion_953.png	Projectile	953	DaybreakExplosion	52	260	5	FDAC2E	orange
+StarDustSky	Background.png	Misc_SkyGradient.png	Misc	-1		8	2048	1	5310A4	purple
+StarDustSky	NPC_402.png	NPC_StardustWormHead_402.png	NPC	402	StardustWormHead	20	18	1	2E7EDF	blue
+StarDustSky	NPC_403.png	NPC_StardustWormBody_403.png	NPC	403	StardustWormBody	20	18	1	3888D3	blue
+StarDustSky	NPC_404.png	NPC_StardustWormTail_404.png	NPC	404	StardustWormTail	20	22	1	267DE3	blue
+StarDustSky	NPC_405.png	NPC_StardustCellBig_405.png	NPC	405	StardustCellBig	52	216	4	2D9AEF	blue
+StarDustSky	NPC_406.png	NPC_StardustCellSmall_406.png	NPC	406	StardustCellSmall	30	60	2	2F96F2	blue
+StarDustSky	NPC_407.png	NPC_StardustJellyfishBig_407.png	NPC	407	StardustJellyfishBig	70	370	5	2F8AE1	blue
+StarDustSky	Planet.png	Misc_Planet.png	Misc	-1		722	722	1	3D8EAB	blue
+StarDustSky	Projectile_232.png	Proj_GemHookSapphire_232.png	Projectile	232	GemHookSapphire	22	16	1	2561C3	blue
+StarDustSky	Projectile_461.png	Proj_ChargedBlasterLaser_461.png	Projectile	461	ChargedBlasterLaser	26	78	3	79D9EE	cyan
+StarDustSky	Projectile_465.png	Proj_CultistBossLightningOrb_465.png	Projectile	465	CultistBossLightningOrb	100	400	4	5FA0C7	blue
+StarDustSky	Projectile_554.png	Proj_Kraken_554.png	Projectile	554	Kraken	16	16	1	238D95	cyan
+StarDustSky	Projectile_605.png	Proj_SpikedSlimeSpike_605.png	Projectile	605	SpikedSlimeSpike	10	20	1	3A5DA8	blue
+StarDustSky	Projectile_614.png	Proj_StardustCellMinionShot_614.png	Projectile	614	StardustCellMinionShot	18	80	4	3A9CE5	blue
+StarDustSky	Projectile_625.png	Proj_StardustDragon1_625.png	Projectile	625	StardustDragon1	32	66	1	789EA5	cyan
+StarDustSky	Projectile_626.png	Proj_StardustDragon2_626.png	Projectile	626	StardustDragon2	32	66	1	979F80	gray
+StarDustSky	Projectile_627.png	Proj_StardustDragon3_627.png	Projectile	627	StardustDragon3	32	66	1	84A19B	gray
+StarDustSky	Projectile_628.png	Proj_StardustDragon4_628.png	Projectile	628	StardustDragon4	32	66	1	3394E6	blue
+StarDustSky	Projectile_649.png	Proj_LunarHookStardust_649.png	Projectile	649	LunarHookStardust	20	24	1	6F94A2	blue
+StarDustSky	Projectile_731.png	Proj_ThunderStaffShot_731.png	Projectile	731	ThunderStaffShot	18	80	4	74D5E8	cyan
+StarDustSky	Projectile_732.png	Proj_ThunderSpearShot_732.png	Projectile	732	ThunderSpearShot	34	64	4	57B9DE	blue
+StarDustSky	Star 0.png	Misc_TwinkleStar_0.png	Misc	-1		72	72	1	2388EA	blue
+StarDustSky	Star 1.png	Misc_TwinkleStar_1.png	Misc	-1		56	56	1	1D8CEA	blue
+VoidMage	Projectile_964.png	Proj_InsanityShadowFriendly_964.png	Projectile	964	InsanityShadowFriendly	80	84	1	EBEBEB	white
+VoidMage	Sun_Eclipse.png	Misc_SunEclipse.png	Misc	-1		64	64	1	A09563	yellow
+VortexSky	Background.png	Misc_SkyGradient.png	Misc	-1		8	2048	1	003C31	black
+VortexSky	Bolt.png	Misc_LightningBolt.png	Misc	-1		348	529	1	51BFBE	cyan
+VortexSky	Flash.png	Misc_LightningFlash.png	Misc	-1		348	529	1	97C0C4	cyan
+VortexSky	NPC_425.png	NPC_VortexRifleman_425.png	NPC	425	VortexRifleman	52	910	13	68A990	green
+VortexSky	NPC_426.png	NPC_VortexHornetQueen_426.png	NPC	426	VortexHornetQueen	66	1050	15	76917C	gray
+VortexSky	NPC_427.png	NPC_VortexHornet_427.png	NPC	427	VortexHornet	48	396	9	718B77	gray
+VortexSky	NPC_429.png	NPC_VortexSoldier_429.png	NPC	429	VortexSoldier	46	660	10	6C8D72	gray
+VortexSky	Planet.png	Misc_Planet.png	Misc	-1		634	634	1	639A67	green
+VortexSky	Projectile_233.png	Proj_GemHookEmerald_233.png	Projectile	233	GemHookEmerald	18	20	1	40A87E	green
+VortexSky	Projectile_254.png	Proj_MagnetSphereBall_254.png	Projectile	254	MagnetSphereBall	38	220	5	0DA690	cyan
+VortexSky	Projectile_436.png	Proj_BrainScramblerBolt_436.png	Projectile	436	BrainScramblerBolt	26	56	4	91FE8F	green
+VortexSky	Projectile_454.png	Proj_PhantasmalSphere_454.png	Projectile	454	PhantasmalSphere	62	124	2	B8F2E0	cyan
+VortexSky	Projectile_462.png	Proj_PhantasmalBolt_462.png	Projectile	462	PhantasmalBolt	18	210	5	57ECCE	cyan
+VortexSky	Projectile_554.png	Proj_Kraken_554.png	Projectile	554	Kraken	16	16	1	238D95	cyan
+VortexSky	Projectile_578.png	Proj_VortexVortexLightning_578.png	Projectile	578	VortexVortexLightning	60	60	1	63A995	cyan
+VortexSky	Projectile_579.png	Proj_VortexVortexPortal_579.png	Projectile	579	VortexVortexPortal	60	60	1	63A995	cyan
+VortexSky	Projectile_605.png	Proj_SpikedSlimeSpike_605.png	Projectile	605	SpikedSlimeSpike	10	20	1	3A5DA8	blue
+VortexSky	Projectile_616.png	Proj_VortexBeaterRocket_616.png	Projectile	616	VortexBeaterRocket	14	20	1	18A99F	cyan
+VortexSky	Projectile_618.png	Proj_NebulaArcanumSubshot_618.png	Projectile	618	NebulaArcanumSubshot	14	20	1	18A99F	cyan
+VortexSky	Projectile_631.png	Proj_PhantasmArrow_631.png	Projectile	631	PhantasmArrow	14	32	1	52B69C	cyan
+VortexSky	Projectile_638.png	Proj_MoonlordBullet_638.png	Projectile	638	MoonlordBullet	2	120	1	54FFC3	green
+VortexSky	Projectile_639.png	Proj_MoonlordArrow_639.png	Projectile	639	MoonlordArrow	14	34	1	4EAA85	green
+VortexSky	Projectile_640.png	Proj_MoonlordArrowTrail_640.png	Projectile	640	MoonlordArrowTrail	6	46	1	7EF1C4	green
+VortexSky	Projectile_641.png	Proj_MoonlordTurret_641.png	Projectile	641	MoonlordTurret	60	60	1	63A995	cyan
+VortexSky	Projectile_642.png	Proj_MoonlordTurretLaser_642.png	Projectile	642	MoonlordTurretLaser	22	162	7	64DBAF	green
+VortexSky	Projectile_645.png	Proj_LunarFlare_645.png	Projectile	645	LunarFlare	98	686	7	60DDB4	cyan
+VortexSky	Projectile_647.png	Proj_LunarHookVortex_647.png	Projectile	647	LunarHookVortex	20	22	1	359C86	cyan
+VortexSky	Projectile_650.png	Proj_SuspiciousTentacle_650.png	Projectile	650	SuspiciousTentacle	32	168	4	75CDAF	green
+WaterMage	Projectile_26.png	Proj_BlueMoon_26.png	Projectile	26	BlueMoon	38	38	1	1D56BB	blue
+WaterMage	Projectile_285.png	Proj_NanoBullet_285.png	Projectile	285	NanoBullet	2	40	1	12B1F0	blue
+WaterMage	Projectile_383.png	Proj_Anchor_383.png	Projectile	383	Anchor	46	48	1	514A43	gray
+WaterMage	Projectile_384.png	Proj_Sharknado_384.png	Projectile	384	Sharknado	162	264	6	2E60CC	blue
+WaterMage	Projectile_385.png	Proj_SharknadoBolt_385.png	Projectile	385	SharknadoBolt	68	204	3	2759C9	blue
+WaterMage	Projectile_386.png	Proj_Cthulunado_386.png	Projectile	386	Cthulunado	162	264	6	2E60CC	blue
+WaterMage	Projectile_407.png	Proj_Tempest_407.png	Projectile	407	Tempest	44	264	6	33C3CD	cyan
+WaterMage	Projectile_409.png	Proj_Typhoon_409.png	Projectile	409	Typhoon	68	204	3	27BDC9	cyan
+WaterMage	Projectile_410.png	Proj_Bubble_410.png	Projectile	410	Bubble	20	20	1	7EDFDE	cyan
+WindMage	Projectile_511.png	Proj_ToxicCloud_511.png	Projectile	511	ToxicCloud	32	32	1	5CD2B7	cyan
+WindMage	Projectile_512.png	Proj_ToxicCloud2_512.png	Projectile	512	ToxicCloud2	40	38	1	5AD1B7	cyan
+WindMage	Projectile_513.png	Proj_ToxicCloud3_513.png	Projectile	513	ToxicCloud3	30	28	1	5BD1B7	cyan
+WindMage	Projectile_63.png	Proj_TheDaoofPow_63.png	Projectile	63	TheDaoofPow	34	34	1	818181	gray
+WindMage	Projectile_684.png	Proj_DD2SquireSonicBoom_684.png	Projectile	684	DD2SquireSonicBoom	80	48	1	C2C2C2	white
+WindMage	Projectile_730.png	Proj_ThunderSpear_730.png	Projectile	730	ThunderSpear	70	70	1	7E6C62	gray
+WindMage	Projectile_969.png	Proj_WeatherPainShot_969.png	Projectile	969	WeatherPainShot	62	528	8	9AA2B1	gray
+WindMage	Projectile_972.png	Proj_NightsEdge_972.png	Projectile	972	NightsEdge	170	680	4	FAFEFE	cyan
+WindMage	Projectile_973.png	Proj_TrueNightsEdge_973.png	Projectile	973	TrueNightsEdge	170	680	4	FAFEFE	cyan
