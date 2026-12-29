@@ -7,7 +7,17 @@ using System.Collections.Generic;
 using System.Linq;
 using Mono.Cecil;
 
-string dll = args.Length > 0 ? args[0] : @"C:\Program Files (x86)\Steam\steamapps\common\tModLoader\tModLoader.dll";
+string dll = args.Length > 0 ? args[0] : null;
+if (dll == null)
+{
+	string dir = Environment.GetEnvironmentVariable("TMODLOADER_DIR");
+	if (string.IsNullOrEmpty(dir))
+	{
+		Console.Error.WriteLine("Usage: IdNames <path to tModLoader.dll>  (or set TMODLOADER_DIR to the tModLoader folder)");
+		return 1;
+	}
+	dll = System.IO.Path.Combine(dir, "tModLoader.dll");
+}
 ModuleDefinition module = ModuleDefinition.ReadModule(dll);
 
 var kinds = new (string Kind, string Type)[]

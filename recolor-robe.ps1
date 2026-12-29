@@ -84,4 +84,4 @@ for ($y = 0; $y -lt $image.Height; $y++) {
 $image.Dispose()
 $result.Save($Output, [System.Drawing.Imaging.ImageFormat]::Png)
 $result.Dispose()
-Write-Output "Salvo: $Output"
+Write-Output "Saved: $Output"

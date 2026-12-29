@@ -2,7 +2,7 @@
 
 # LunaticMovset-tools
 
-Ferramentas de apoio ao desenvolvimento do mod **LunaticMovset** para Terraria (tModLoader). O repositório reúne o compilador de shaders, o código-fonte dos shaders HLSL, utilitários para catalogar assets do jogo, scripts de recoloração de sprites e backups de versões anteriores de conteúdo do mod.
+Ferramentas de apoio ao desenvolvimento do mod **LunaticMovset** para Terraria (tModLoader). O repositório reúne o compilador de shaders, o código-fonte dos shaders HLSL, utilitários para catalogar assets do jogo, scripts de recoloração de sprites e um backup de uma versão anterior de conteúdo do mod.
 
 O código do mod em si não está neste repositório: os scripts esperam encontrá-lo em pastas irmãs (veja [Configuração](#configuração)).
 
@@ -18,7 +18,7 @@ O código do mod em si não está neste repositório: os scripts esperam encontr
   - `vanilla`: indexa um dump da pasta `Images` do jogo sem renomear nada, gerando `CATALOG.md`, `catalog.tsv` e folhas de contato paginadas.
 - **recolor-robe.ps1**: recolore o manto do cultista deslocando o matiz (apenas pixels na faixa azul do manto; máscara branca e detalhes dourados são preservados).
 - **recolor-robe-gradient.ps1**: recolore o manto com mapa de gradiente de três cores (sombra, principal, destaque), com pontilhado opcional de uma quarta cor.
-- **Backups**: cópias de versões anteriores de conteúdo do mod (`Supernova_v1`, com código C# e um shader, e `CultistRobe_v1`, com imagens).
+- **Backups**: cópia de uma versão anterior de conteúdo do mod (`Supernova_v1`, com código C# e um shader).
 - **AssetCatalog/*.tsv**: dados gerados pelo catalogador (`catalog.tsv`, `descriptions.tsv`, `id-names.tsv`, `renames.tsv`).
 
 ## Stack
@@ -37,7 +37,6 @@ O código do mod em si não está neste repositório: os scripts esperam encontr
 │   ├── IdNames/          # extrai IDs do tModLoader.dll (IdNames.csproj)
 │   └── *.tsv             # catálogo, descrições, IDs e renomeações
 ├── Backups/
-│   ├── CultistRobe_v1/   # imagens do manto
 │   └── Supernova_v1/     # código C# e shader da versão 1 do Supernova
 ├── ShaderCompiler/       # compilador .fx -> .fxc
 ├── Shaders/              # fontes HLSL (subpastas = outros mods)
@@ -52,7 +51,7 @@ O código do mod em si não está neste repositório: os scripts esperam encontr
 - Windows (o compilador de shaders e o catalogador dependem de componentes do Windows)
 - .NET SDK 8.0
 - PowerShell
-- tModLoader instalado (necessário para o `IdNames`, que lê o `tModLoader.dll` e o Mono.Cecil)
+- tModLoader instalado (necessário para o `IdNames`, que lê o `tModLoader.dll` e o Mono.Cecil); defina a variável de ambiente `TMODLOADER_DIR` com a pasta dele antes de compilar o `IdNames`
 
 ## Instalação e build
 
@@ -81,7 +80,7 @@ Compilar todos os shaders do repositório:
 ./compile-shaders.ps1
 ```
 
-Gerar a lista de IDs vanilla (o caminho do `tModLoader.dll` é opcional):
+Gerar a lista de IDs vanilla (passe o caminho do `tModLoader.dll` ou defina `TMODLOADER_DIR`):
 
 ```powershell
 dotnet run --project AssetCatalog/IdNames -- "<caminho>\tModLoader.dll" > AssetCatalog/id-names.tsv
@@ -95,7 +94,7 @@ dotnet run --project AssetCatalog/Catalog -- apply <assetsRoot> <catalog.tsv> [d
 dotnet run --project AssetCatalog/Catalog -- vanilla <imagesRoot> AssetCatalog/id-names.tsv [Tipo,Tipo...]
 ```
 
-Recolorir o manto:
+Recolorir o manto (você deve fornecer a sua própria imagem de entrada, por exemplo o sprite do manto extraído da sua cópia do jogo; nenhuma arte do jogo acompanha este repositório):
 
 ```powershell
 ./recolor-robe.ps1 <source.png> <output.png> <hue> <saturationScale> <valueScale> [valueFloor]
@@ -105,4 +104,5 @@ Recolorir o manto:
 ## Configuração
 
 - `compile-shaders.ps1` assume que este repositório fica ao lado das pastas dos mods: os shaders de `Shaders/` vão para `..\LunaticMovset\Assets\Effects` e os de cada subpasta (por exemplo `AstralFx`) vão para `..\<Subpasta>\Assets\Effects`.
-- `AssetCatalog/IdNames/IdNames.csproj` aponta para o `Mono.Cecil.dll` dentro da instalação do tModLoader (caminho padrão da Steam). Se o tModLoader estiver em outro local, ajuste o `HintPath`; o caminho do `tModLoader.dll` também pode ser passado como argumento.
+- `AssetCatalog/IdNames/IdNames.csproj` procura o `Mono.Cecil.dll` na instalação do tModLoader indicada pela variável de ambiente `TMODLOADER_DIR` (ou `-p:TModLoaderDir=<pasta>`); a compilação falha com mensagem clara se ela não estiver definida. O caminho do `tModLoader.dll` também pode ser passado como argumento.
+- As ferramentas e scripts exibem mensagens em inglês; não há configuração de idioma (são ferramentas de linha de comando).
