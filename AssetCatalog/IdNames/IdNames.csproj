@@ -4,9 +4,16 @@
 		<TargetFramework>net8.0</TargetFramework>
 		<Nullable>disable</Nullable>
 	</PropertyGroup>
+	<!-- Set the TMODLOADER_DIR environment variable (or pass -p:TModLoaderDir=...) to your tModLoader install folder. -->
+	<PropertyGroup>
+		<TModLoaderDir Condition="'$(TModLoaderDir)' == ''">$(TMODLOADER_DIR)</TModLoaderDir>
+	</PropertyGroup>
+	<Target Name="CheckTModLoaderDir" BeforeTargets="ResolveAssemblyReferences;CoreCompile">
+		<Error Condition="'$(TModLoaderDir)' == ''" Text="Set the TMODLOADER_DIR environment variable (or -p:TModLoaderDir=...) to your tModLoader installation folder." />
+	</Target>
 	<ItemGroup>
 		<Reference Include="Mono.Cecil">
-			<HintPath>C:\Program Files (x86)\Steam\steamapps\common\tModLoader\Libraries\mono.cecil\0.11.6\lib\netstandard2.0\Mono.Cecil.dll</HintPath>
+			<HintPath>$(TModLoaderDir)\Libraries\mono.cecil\0.11.6\lib\netstandard2.0\Mono.Cecil.dll</HintPath>
 		</Reference>
 	</ItemGroup>
 </Project>

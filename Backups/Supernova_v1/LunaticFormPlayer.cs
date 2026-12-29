@@ -1130,7 +1130,7 @@ namespace LunaticMovset.Content.Players
 			summonAnimationTimer = SummonAnimationTicks;
 
 			Player.AddBuff(ModContent.BuffType<LunarRenewal>(), ScaledDuration(RenewalDuration));
-			CombatText.NewText(Player.getRect(), new Color(120, 255, 160), "Renovacao lunar");
+			CombatText.NewText(Player.getRect(), new Color(120, 255, 160), "Lunar Renewal");
 			SoundEngine.PlaySound(SoundID.Item4, Player.Center);
 			BuffBurst(DustID.GreenTorch, 0f);
 		}
@@ -1141,7 +1141,7 @@ namespace LunaticMovset.Content.Players
 			summonAnimationTimer = SummonAnimationTicks;
 
 			Player.AddBuff(ModContent.BuffType<LunarFrenzy>(), ScaledDuration(FrenzyDuration));
-			CombatText.NewText(Player.getRect(), new Color(255, 150, 70), "Furia lunar");
+			CombatText.NewText(Player.getRect(), new Color(255, 150, 70), "Lunar Fury");
 			SoundEngine.PlaySound(SoundID.Item119, Player.Center);
 			BuffBurst(DustID.SolarFlare, 1f);
 		}
